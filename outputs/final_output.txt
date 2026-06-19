@@ -1,0 +1,20 @@
+🏏 CLUSTERED SUMMARIES OUTPUT
+
+Cluster_2
+Number of Articles: 3
+Summary:
+ ICC Men's T20 World Cup, 2026 Get all the latest updates and exclusive content . Namibia v Scotland in first match of the tournament in 2026 . Samoa go back-to-back to claim Women's U19 World Cup spot . Bangladesh name squad for first two New Zealand ODIs . Pakistan to host Zimbabwe ahead of T20 tournament .
+--------------------------------------------------
+
+Cluster_0
+Number of Articles: 6
+Summary:
+ Samoa go back-to-back to claim Women's U19 T20 World Cup spot Namibia v Scotland in ICC Men's CWC League 2 . Regular cricket key as India gear up for WT20WC 2026 England’s Test hopefuls fine tune ahead of stacked summer . Bangladesh name squad for first two New Zealand ODIs .
+--------------------------------------------------
+
+Cluster_1
+Number of Articles: 1
+Summary:
+ ICC Criiio cricket programme launches in Bhutan . Find out how to play CRIIO   anywhere, anytime, anyone how you need to learn how to . all you need is a bat, a ball and a friend!
+--------------------------------------------------
+
